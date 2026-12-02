@@ -1,5 +1,9 @@
 # docker-ota-deploy
 
+[![CI](https://github.com/0xHooman/docker-ota-deploy/actions/workflows/ci.yml/badge.svg)](https://github.com/0xHooman/docker-ota-deploy/actions/workflows/ci.yml)
+![Bash](https://img.shields.io/badge/bash-4EAA25?logo=gnubash&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 Deploy a single-page app's static build **into a running nginx container** in seconds, without rebuilding the image or restarting anything. Every deploy keeps an image snapshot so you can roll back.
 
 It was extracted from the deploy routine of a production CRM that ships frontend fixes several times a day.
